@@ -12,8 +12,8 @@ Każda grupa losuje niezależnie. Każdy dostaje jedną osobę, nikt nie trafia 
 
 | Urządzenie | Jak uruchomić |
 |---|---|
-| Windows 10 lub 11, x64 | Rozpakuj cały ZIP z wydania i otwórz `Gwiazdka.exe`. Zostaw plik `resources.neu` obok programu. Wymagany jest WebView2. |
-| Mac z Intelem lub Apple Silicon | Rozpakuj ZIP dla macOS i przenieś aplikację do Programów. Możesz też otworzyć stronę w Safari i wybrać **Plik → Dodaj do Docka**. |
+| [Windows 10 lub 11, x64](https://github.com/SPAxGame/gwiazdkowe-losowanie/releases/latest/download/Gwiazdka-Windows-x64.zip) | Rozpakuj cały ZIP z wydania i otwórz `Gwiazdka.exe`. Zostaw plik `resources.neu` obok programu. Wymagany jest WebView2. |
+| [Mac z Intelem lub Apple Silicon](https://github.com/SPAxGame/gwiazdkowe-losowanie/releases/latest/download/Gwiazdka-macOS.zip) | Rozpakuj ZIP dla macOS i przenieś aplikację do Programów. Możesz też otworzyć stronę w Safari i wybrać **Plik → Dodaj do Docka**. |
 | [iPhone i iPad](https://support.apple.com/pl-pl/guide/iphone/iphea86e5236/ios) | Otwórz aplikację w Safari. Wybierz **Udostępnij → Dodaj do ekranu początkowego**. Jeśli widzisz przełącznik otwierania jako aplikacji internetowej, włącz go i stuknij **Dodaj**. |
 | [Android](https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid&hl=pl) | Otwórz aplikację w Chrome i wybierz **Zainstaluj** lub skorzystaj z menu **⋮ → Dodaj do ekranu głównego → Zainstaluj**. |
 
@@ -40,6 +40,18 @@ Wydania komputerowe nie mają podpisu wydawcy ani notaryzacji Apple. Jeśli syst
 **Zachowaj zaproszenia przed zamknięciem formularza.** Lista linków znika po odświeżeniu. Wysłane linki nadal działają pod tym samym adresem witryny. Każde nowe utworzenie listy to nowy układ. Wyślij wszystkim linki z jednej listy.
 
 W tej wersji dane jednej pary są zakodowane we fragmencie adresu po znaku `#`. Każdy posiadacz linku, w tym organizator, może odczytać wynik lub zmienić jego kopię. Linki nie są szyfrowane, nie mają daty ważności i nie można ich pojedynczo odwołać. Nie wklejaj ich na publiczny czat ani do repozytorium.
+
+### Budowanie paczek dla Windows i macOS
+
+Zainstaluj Node.js 24 LTS. W katalogu z `package.json` wykonaj kolejno
+
+```sh
+npm ci
+npm test
+npm run build
+```
+
+W folderze `dist` znajdziesz obie paczki i plik z sumami SHA-256. Skrypt pobiera [Neutralinojs](https://github.com/neutralinojs/neutralinojs/releases/tag/v6.11.0) i sprawdza jego sumę przed użyciem. Wersja komputerowa tworzy osobiste zaproszenia kierujące do publicznej aplikacji. Jeśli udostępniasz własną kopię na GitHub Pages, ustaw przed budową zmienną środowiskową `APP_URL` na swój adres HTTPS z końcowym ukośnikiem. Pusta wartość oznacza tworzenie samych kodów.
 
 ### Cloudflare Workers
 
