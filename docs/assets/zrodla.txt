@@ -1,0 +1,13 @@
+FreeSVG • CC0
+Gałązka • Romina, https://freesvg.org/pine-branch
+Laski • OpenClipart, https://freesvg.org/christmas-candy-cane
+Sanie • https://freesvg.org/cartoon-santa-in-sleigh-pulled-by-reindeer
+
+Microsoft Fluent Emoji • MIT • license-fluent.txt
+https://github.com/microsoft/fluentui-emoji
+
+Lucide • license-0.txt
+https://lucide.dev/
+
+Śnieżynka na kole • Google Noto Emoji • Apache 2.0 • license-noto.txt
+https://github.com/googlefonts/noto-emoji/blob/v2.034/svg/emoji_u2744.svg

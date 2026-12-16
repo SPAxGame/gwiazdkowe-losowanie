@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars*
+.env*
+.prywatne/
+*.log
+*.zip
+Zaproszenia.html
+files.mjs

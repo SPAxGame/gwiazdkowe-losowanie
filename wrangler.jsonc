@@ -1,0 +1,17 @@
+{
+  "name": "gwiazdkowe-losowanie",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-15",
+  "assets": {
+    "directory": "./docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/api/*"]
+  },
+  "ratelimits": [
+    { "name": "NEW_GROUPS", "namespace_id": "187501", "simple": {"limit": 10, "period": 60} }
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "GROUPS", "class_name": "Group" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Group"] }]
+}
